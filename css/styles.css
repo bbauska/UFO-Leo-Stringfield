@@ -235,7 +235,115 @@ p:first-of-type:first-letter {
   color: #666;
   font-size: 1.1rem;
 }
+/* Added 12/03/2026 */
+/* Base reset for all blockquotes */
+blockquote {
+  max-width: 650px;
+  margin: 2.5rem auto;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
 
+blockquote p {
+  margin: 0 0 0.75rem 0;
+}
+
+blockquote cite {
+  display: block;
+  font-style: normal;
+  font-size: 0.9rem;
+}
+
+/* =========================================
+   1. Classic Left Accent Bar
+   ========================================= */
+.quote-classic {
+  padding: 1.25rem 1.75rem;
+  background-color: #f8fafc;
+  border-left: 6px solid #3b82f6;
+  color: #1e293b;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.quote-classic cite {
+  color: #64748b;
+  font-weight: 600;
+}
+
+/* =========================================
+   2. Large Decorative Quote Mark
+   ========================================= */
+.quote-modern {
+  position: relative;
+  padding: 2rem 2rem 1.5rem 3.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  color: #0f172a;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.quote-modern::before {
+  content: "\201C"; /* Left double quotation mark */
+  position: absolute;
+  top: -0.2rem;
+  left: 1rem;
+  font-family: Georgia, serif;
+  font-size: 4.5rem;
+  color: #10b981;
+  line-height: 1;
+}
+
+.quote-modern cite {
+  color: #10b981;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* =========================================
+   3. Centered Editorial Pull-Quote
+   ========================================= */
+.quote-editorial {
+  padding: 2rem 1rem;
+  border-top: 2px solid #111827;
+  border-bottom: 2px solid #111827;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.45rem;
+  color: #111827;
+}
+
+.quote-editorial cite {
+  font-family: system-ui, sans-serif;
+  color: #4b5563;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+/* =========================================
+   4. Dark Mode Card
+   ========================================= */
+.quote-dark {
+  padding: 2rem;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: #f8fafc;
+  border-radius: 12px;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.quote-dark cite {
+  color: #38bdf8;
+  text-align: right;
+  font-weight: 500;
+}
+/* End of 12/03/2026 addition */
 /* Outer blockquote */
 blockquote {
   margin: 1.5rem 0;
