@@ -243,15 +243,20 @@ blockquote {
   box-sizing: border-box;
   font-family: system-ui, -apple-system, sans-serif;
 }
-
 blockquote p {
   margin: 0 0 0.75rem 0;
 }
-
 blockquote cite {
   display: block;
   font-style: normal;
   font-size: 0.9rem;
+}
+
+span {
+  max-width: 650px;
+  margin: 2.5rem auto 0.75rem 1.25rem;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
 /* =========================================
@@ -265,7 +270,6 @@ blockquote cite {
   font-size: 1.15rem;
   line-height: 1.6;
 }
-
 .quote-classic cite {
   color: #64748b;
   font-weight: 600;
@@ -285,7 +289,6 @@ blockquote cite {
   font-size: 1.15rem;
   line-height: 1.6;
 }
-
 .quote-modern::before {
   content: "\201C"; /* Left double quotation mark */
   position: absolute;
@@ -296,7 +299,6 @@ blockquote cite {
   color: #10b981;
   line-height: 1;
 }
-
 .quote-modern cite {
   color: #10b981;
   font-weight: 700;
@@ -317,7 +319,6 @@ blockquote cite {
   font-size: 1.45rem;
   color: #111827;
 }
-
 .quote-editorial cite {
   font-family: system-ui, sans-serif;
   color: #4b5563;
@@ -337,7 +338,6 @@ blockquote cite {
   font-size: 1.15rem;
   line-height: 1.6;
 }
-
 .quote-dark cite {
   color: #38bdf8;
   text-align: right;
@@ -352,7 +352,6 @@ blockquote {
   background-color: #f8fafc;
   color: #1e293b;
 }
-
 /* Nested inner blockquote */
 blockquote blockquote {
   margin: 1rem 0;
@@ -361,7 +360,6 @@ blockquote blockquote {
   background-color: #e2e8f0;      /* Slightly darker background */
   font-style: italic;
 }
-
 /* Remove extra margin from paragraphs inside quotes */
 blockquote p:first-child {
   margin-top: 0;
