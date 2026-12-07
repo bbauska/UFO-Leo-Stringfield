@@ -250,12 +250,13 @@ span {
   display: inline-block;
   margin-left: 1.5em;
   max-width: 650px;
-  line-height: 0.8;  /* .8 */
+  line-height: 0.9;  /* .8 */
   box-sizing: border-box;
-  font-family: system-ui, -apple-system, sans-serif;
-  font-size: 0.8rem;
+  font-family: Montserrat, "Segoe UI", Arial, sans-serif;
+  font-size: 0.9rem;
   font-weight: 500;
 }
+/*  font-family: sans-serif, system-ui, -apple-system, serif; */
 
 /* Base reset for all blockquotes */
 blockquote {
