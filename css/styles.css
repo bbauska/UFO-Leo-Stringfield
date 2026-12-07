@@ -235,6 +235,20 @@ p:first-of-type:first-letter {
   color: #666;
   font-size: 1.1rem;
 }
+
+.asterisk {
+  padding: 0.75em;
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 0.8;
+}
+.asterisk-2 {
+  padding: 0.75em;
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 0.8;
+}
+  
 /* Added 12/03/2026 */
 /* Base reset for all blockquotes */
 blockquote {
@@ -253,12 +267,13 @@ blockquote cite {
 }
 
 span {
-  max-width: 650px;
-  margin: auto auto auto 2.5rem;
+  max-width: 550px;
+  margin: 1.0rem 1.0rem 1.0rem 2.5rem;
   line-height: 0.8;
   box-sizing: border-box;
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 0.8rem;
+  font-weight: 600;
 }
 
 /* =========================================
