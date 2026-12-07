@@ -1,4 +1,4 @@
-/* /js/script.js of UFO-Leo-Stringfield for stringfield.bauska.org */
+/* /js/script.js of UFO-Leo-Stringfield for ufo-leo.bauska.org */
 /* hide these elements on page load */
 $('#main-menu, .menu-close').hide();
 
