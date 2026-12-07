@@ -270,11 +270,11 @@ span {
   display: inline-block;
   margin-left: 1.5em;
   max-width: 650px;
-  line-height: 1.1;  /* .8 */
+  line-height: 1.0;  /* .8 */
   box-sizing: border-box;
   font-family: system-ui, -apple-system, sans-serif;
-  font-size: 1.1rem;
-  font-weight: 600;
+  font-size: 1.0rem;
+  font-weight: 400;
 }
 
 /* =========================================
