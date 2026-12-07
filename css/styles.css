@@ -254,10 +254,11 @@ blockquote cite {
 
 span {
   max-width: 650px;
-  margin: auto auto auto 1.5rem;
+  margin: auto auto auto 2.5rem;
   line-height: 0.8;
   box-sizing: border-box;
   font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.8rem;
 }
 
 /* =========================================
