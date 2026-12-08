@@ -379,3 +379,35 @@ blockquote blockquote {
 blockquote p:first-child {
   margin-top: 0;
 }
+
+/* table for status report 6 */
+table {
+  width: 100%;
+  max-width: 600px;
+  border-collapse: collapse;
+  font-family: system-ui, sans-serif;
+}
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 12px 16px;
+  text-align: left;
+}
+/* Top 4 headings */
+thead th {
+  background-color: #1e293b;
+  color: #ffffff;
+  width: 50%;
+}
+/* Secondary header row in thead */
+thead tr:nth-child(2) th {
+  background-color: #334155;
+  font-weight: 600;
+}
+/* Middle spanning heading */
+.middle-heading {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  text-align: center;
+  font-weight: 700;
+}
+
