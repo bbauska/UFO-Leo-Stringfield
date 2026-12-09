@@ -252,7 +252,7 @@ span {
   max-width: 650px;
   line-height: 0.9;  /* .8 */
   box-sizing: border-box;
-  font-family: Montserrat, "Segoe UI", Arial, sans-serif;
+  font-family: "IM Fell DW Pica", serif;, Montserrat, "Segoe UI", Arial, sans-serif;
   font-size: 0.9rem;
   font-weight: 500;
 }
@@ -263,7 +263,7 @@ blockquote {
   max-width: 650px;
   margin: 2.5rem auto;
   box-sizing: border-box;
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: "IM Fell DW Pica", serif;, system-ui, -apple-system, sans-serif;
 }
 blockquote p {
   margin: 0 0 0.75rem 0;
@@ -279,9 +279,9 @@ blockquote cite {
    ========================================= */
 .quote-classic {
   padding: 1.25rem 1.75rem;
-  background-color: #f8fafc;
-  border-left: 6px solid #3b82f6;
-  color: #1e293b;
+  background-color: #f8fafc;  /* Light grayish blue */
+  border-left: 6px solid #3b82f6;  /* Bright blue */
+  color: #1e293b;  /* Very dark desaturated blue */
   font-size: 1.15rem;
   line-height: 1.6;
 }
@@ -296,11 +296,11 @@ blockquote cite {
 .quote-modern {
   position: relative;
   padding: 2rem 2rem 1.5rem 3.5rem;
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  background-color: #ffffff;  /* white */
+  border: 1px solid #e2e8f0;  /* Light grayish blue */
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-  color: #0f172a;
+  color: #0f172a;  /* Very dark (mostly black) blue. */
   font-size: 1.15rem;
   line-height: 1.6;
 }
@@ -311,11 +311,11 @@ blockquote cite {
   left: 1rem;
   font-family: Georgia, serif;
   font-size: 4.5rem;
-  color: #10b981;
+  color: #10b981;  /* Strong cyan - lime green */
   line-height: 1;
 }
 .quote-modern cite {
-  color: #10b981;
+  color: #10b981;  /* Strong cyan - lime green */
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -326,13 +326,13 @@ blockquote cite {
    ========================================= */
 .quote-editorial {
   padding: 2rem 1rem;
-  border-top: 2px solid #111827;
+  border-top: 2px solid #111827;  /* Very dark (mostly black) blue */
   border-bottom: 2px solid #111827;
   text-align: center;
   font-family: Georgia, serif;
   font-style: italic;
   font-size: 1.45rem;
-  color: #111827;
+  color: #111827;  /* Very dark (mostly black) blue */
 }
 .quote-editorial cite {
   font-family: system-ui, sans-serif;
@@ -347,14 +347,14 @@ blockquote cite {
    ========================================= */
 .quote-dark {
   padding: 2rem;
-  background: linear-gradient(135deg, #1e293b, #0f172a);
-  color: #f8fafc;
+  background: linear-gradient(135deg, #1e293b, #0f172a);  /* Very dark desaturated blue & Very dark (mostly black) blue */
+  color: #f8fafc;  /* Light grayish blue */
   border-radius: 12px;
   font-size: 1.15rem;
   line-height: 1.6;
 }
 .quote-dark cite {
-  color: #38bdf8;
+  color: #38bdf8;  /* Bright blue */
   text-align: right;
   font-weight: 500;
 }
@@ -364,8 +364,8 @@ blockquote {
   margin: 1.5rem 0;
   padding: 1rem 1.25rem;
   border-left: 4px solid #2563eb; /* Blue accent bar */
-  background-color: #f8fafc;
-  color: #1e293b;
+  background-color: #f8fafc;  /* light grayish blue */
+  color: #1e293b;  /* Very dark desaturated blue */
 }
 /* Nested inner blockquote */
 blockquote blockquote {
@@ -416,4 +416,3 @@ thead tr:nth-child(2) th {
   text-align: center;
   font-weight: 700;
 }
-
