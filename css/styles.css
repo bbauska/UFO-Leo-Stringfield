@@ -380,7 +380,7 @@ blockquote p:first-child {
   margin-top: 0;
 }
 
-/* table for status report 6 */
+/* table for status report 6 v1 */
 table {
   width: 100%;
   max-width: 600px;
@@ -388,7 +388,7 @@ table {
   font-family: system-ui, sans-serif;
 }
 th {
-  border: 1px solid #ccc;
+  border: 1px solid #ccc;  /* Light gray */
   padding: 12px;
   background-color: #f4f4f4;  /* Very light gray (mostly white) */
   text-align: center; /* Centers all headings */
@@ -401,7 +401,7 @@ td {
 /* Top 4 headings */
 thead th {
   background-color: #f4f4f4;  /* Very light gray (mostly white) */
-  color: #ffffff;  /* White */
+  color: #334155;  /* Very dark desaturated blue, was: fff=White */
   width: 50%;
 }
 /* Secondary header row in thead */
