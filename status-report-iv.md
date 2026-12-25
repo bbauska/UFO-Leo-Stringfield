@@ -32,13 +32,15 @@ Fort Dix, New Jersey
 <p>s I recall this story years ago, the government documents couldn't be substantiated as real. This was the era when a lot of government document fakes were circulating. I have a folder full of them.</p>
 
 <h3>Detailed reports and documents</h3>
-<a href="https://www.nicap.org/reports/fortdix.htm">A Briefing - Alien Being Shot Dead By MPs (Richard Hall)</a>
-<a href="http://www.nicap.org/reports/fortdixIAL.htm">Re-Investigation Activity Log (Fran Ridge)</a>
-<a href="https://www.nicap.org/docs/fortdix/780118fordix_docs.pdf">docs/fortdix/780118fordix_docs.pdf (all docs in one pdf)</a>
-<a href="https://www.nicap.org/docs/fortdix/">Current folder on Fort Dix Incident (not including web pages)</a>
-<a href="https://www.nicap.org/reports/fortdixCAUS.htm">Dix-McGuire: The Smoking Gun Has Emerged [Sept 1985] (CAUS)</a>
-<a href="https://www.nicap.org/reports/fortdixSYM.htm">Fatal Encounter At Fort Dix-McGuire AFB: A Case Study, Status Report IV [Summer 1985] (Leonard Stringfield)</a>
-<a href="https://www.nicap.org/reports/runningcode_hall.htm">Running Code: The Night The Alien Died (Richard Hall)</a>
-<a href="https://www.nicap.org/reports/fortdixup.htm">Case Update: (Leonard Stringfield/Richard Hall, MUJ-230)</a>
+<ul>
+  <li><a href="https://www.nicap.org/reports/fortdix.htm">A Briefing - Alien Being Shot Dead By MPs (Richard Hall)</a></li>
+  <li><a href="http://www.nicap.org/reports/fortdixIAL.htm">Re-Investigation Activity Log (Fran Ridge)</a></li>
+  <li><a href="https://www.nicap.org/docs/fortdix/780118fordix_docs.pdf">docs/fortdix/780118fordix_docs.pdf (all docs in one pdf)</a></li>
+  <li><a href="https://www.nicap.org/docs/fortdix/">Current folder on Fort Dix Incident (not including web pages)</a></li>
+  <li><a href="https://www.nicap.org/reports/fortdixCAUS.htm">Dix-McGuire: The Smoking Gun Has Emerged [Sept 1985] (CAUS)</a></li>
+  <li><a href="https://www.nicap.org/reports/fortdixSYM.htm">Fatal Encounter At Fort Dix-McGuire AFB: A Case Study, Status Report IV [Summer 1985] (Leonard Stringfield)</a></li>
+  <li><a href="https://www.nicap.org/reports/runningcode_hall.htm">Running Code: The Night The Alien Died (Richard Hall)</a></li>
+  <li><a href="https://www.nicap.org/reports/fortdixup.htm">Case Update: (Leonard Stringfield/Richard Hall, MUJ-230)</a></li>
+</ul>
 
-<a href="https://www.nicap.org/">NICAP Home Page</a>
+<p><a href="https://www.nicap.org/">NICAP Home Page</a></p>
