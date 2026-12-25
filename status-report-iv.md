@@ -29,7 +29,7 @@ Fort Dix, New Jersey
 <p>The story came from an Air Policeman whom I have come to know very well, via Len Stringfield. Len and I worked together on the investigation.</p>
 
 <h3>Barry Greenwood:</h3>
-<p>s I recall this story years ago, the government documents couldn't be substantiated as real. This was the era when a lot of government document fakes were circulating. I have a folder full of them.</p>
+<p>I recall this story years ago, the government documents couldn't be substantiated as real. This was the era when a lot of government document fakes were circulating. I have a folder full of them.</p>
 
 <h3>Detailed reports and documents</h3>
 <ul>
